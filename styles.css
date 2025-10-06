@@ -1,0 +1,85 @@
+/* Uganda Votes 2026 — Shared Styles */
+:root{
+  --ug-black:#000; --ug-yellow:#ffd100; --ug-red:#d40000;
+  --bg:#0b0c0d; --bg-2:#111214; --card:#151618; --border:#23262a;
+  --text:#e9eaeb; --muted:#c7c9cc; --link:#7cc2ff; --ok:#1e9e63;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial; background:linear-gradient(180deg,var(--bg) 0%,var(--bg-2) 100%); color:var(--text)}
+img{max-width:100%;display:block}
+a{color:var(--link)}
+
+.container{width:min(1120px,92vw);margin:0 auto}
+
+/* Flag */
+.flag{display:inline-flex;width:28px;height:18px;border:1px solid #222}
+.flag .b{flex:1;background:var(--ug-black)}
+.flag .y{flex:1;background:var(--ug-yellow)}
+.flag .r{flex:1;background:var(--ug-red)}
+
+/* Navbar */
+.nav{position:sticky;top:0;z-index:50;backdrop-filter:blur(10px);background:rgba(10,11,12,.65);border-bottom:1px solid #1f2124}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+.brand{display:flex;gap:10px;align-items:center;color:var(--text);text-decoration:none;font-weight:800}
+.menu{display:flex;gap:14px;align-items:center}
+.menu a{color:var(--text);text-decoration:none;padding:8px 10px;border-radius:8px;font-weight:600}
+.menu a:hover{background:#1b1d20}
+.cta-btn{background:var(--ug-yellow);color:#111;padding:10px 14px;border-radius:10px;font-weight:800;border:none;cursor:pointer;text-decoration:none;display:inline-flex}
+.cta-btn:hover{filter:brightness(.95)}
+.hamburger{display:none;background:transparent;border:0;color:var(--text);font-size:24px}
+.drawer{position:fixed;top:60px;right:10px;background:#121316;border:1px solid var(--border);padding:10px;border-radius:12px;display:grid;gap:6px;width:min(90vw,300px)}
+@media (max-width:860px){.menu{display:none}.hamburger{display:inline-flex}}
+[hidden]{display:none !important}
+
+/* Hero */
+.hero{padding:62px 0 28px;border-bottom:1px solid #1b1d20;background:
+  radial-gradient(1000px 300px at 50% -50px, rgba(255,209,0,.18), transparent),
+  radial-gradient(900px 300px at 10% -100px, rgba(212,0,0,.22), transparent),
+  radial-gradient(700px 260px at 90% -120px, rgba(0,0,0,.65), transparent)}
+.hero h1{font-size:clamp(28px,4vw,46px);margin:0 0 10px}
+.hero .muted{color:var(--muted)}
+.hero .btn-row{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 6px}
+.hero-media{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}
+.hero-media img{border:1px solid var(--border);border-radius:12px;background:#131416}
+
+/* Sections */
+.section{padding:34px 0}
+.badge{display:inline-block;font-size:12px;padding:4px 8px;border-radius:999px;background:#131416;border:1px solid #2b2e33;color:var(--muted)}
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.card-grid.two{grid-template-columns:repeat(2,1fr)}
+.card-grid.three{grid-template-columns:repeat(3,1fr)}
+@media (max-width:980px){.card-grid,.card-grid.two,.card-grid.three{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){.card-grid,.card-grid.two,.card-grid.three{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:16px}
+.card h3{margin:0 0 6px}
+.card p{margin:0 0 10px;color:var(--muted)}
+.card a.btn{color:var(--text)}
+.card.media{display:grid;grid-template-columns:140px 1fr;gap:12px;align-items:center}
+@media (max-width:640px){.card.media{grid-template-columns:1fr}}
+
+/* Lists */
+.list{margin:8px 0 0 18px}
+.list li{margin:6px 0}
+
+/* Buttons */
+.btn{background:#1b1d20;border:1px solid #2a2d32;color:var(--text);padding:10px 12px;border-radius:10px;text-decoration:none;display:inline-flex;gap:8px;align-items:center}
+.btn:hover{background:#202328}
+.btn.primary{background:var(--ug-yellow);color:#111;border-color:#e0b800}
+.btn.ghost{background:transparent;border:1px dashed var(--border)}
+
+.note{font-size:13px;color:var(--muted)}
+.ok{color:var(--ok);font-weight:700}
+
+/* Footer */
+.site-footer{margin-top:28px;padding:24px 0 60px;border-top:1px solid #1b1d20;color:var(--muted);font-size:14px}
+.site-footer a{color:var(--link);text-decoration:none}
+
+/* Utilities */
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media (max-width:800px){.grid-2{grid-template-columns:1fr}}
+.kicker{color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:.5px;font-size:12px}
+
+/* Accessibility helpers */
+.skip-link{position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden}
+.skip-link:focus{position:static;width:auto;height:auto;padding:8px;background:#000;color:#fff}

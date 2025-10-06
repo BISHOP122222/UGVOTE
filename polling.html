@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Polling & Results — Uganda Votes 2026</title>
+  <meta name="description" content="Find your polling station, understand how to vote, and follow official results for Uganda 2026." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="nav" role="banner">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html"><span class="flag" aria-hidden="true"><span class="b"></span><span class="y"></span><span class="r"></span><span class="b"></span><span class="y"></span><span class="r"></span></span><strong>Uganda Votes 2026</strong></a>
+      <nav class="menu" aria-label="Primary">
+        <a href="voter-guide.html">Voter Guide</a>
+        <a href="candidates.html">Candidates & Issues</a>
+        <a aria-current="page" href="polling.html">Polling & Results</a>
+        <a href="resources.html">Resources</a>
+        <a class="cta-btn" href="https://www.ec.or.ug/" target="_blank" rel="noopener">EC Website</a>
+      </nav>
+      <button class="hamburger" aria-label="Open menu" onclick="toggleMenu()">☰</button>
+    </div>
+    <div id="drawer" class="drawer" hidden>
+      <a href="voter-guide.html">Voter Guide</a>
+      <a href="candidates.html">Candidates & Issues</a>
+      <a aria-current="page" href="polling.html">Polling & Results</a>
+      <a href="resources.html">Resources</a>
+      <a class="cta-btn" href="https://www.ec.or.ug/" target="_blank" rel="noopener">EC Website</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container">
+        <span class="badge">Polling</span>
+        <h1>Polling & Results</h1>
+        <p class="muted">Find your station, learn the steps, and follow official results confidently.</p>
+      </div>
+    </section>
+
+    <section class="section" id="stations">
+      <div class="container grid-2">
+        <div>
+          <h2>Find your polling station</h2>
+          <ul class="list">
+            <li>Confirm your station during EC display/exhibition periods.</li>
+            <li>Carry acceptable ID as guided by EC on polling day.</li>
+            <li>Arrive early; queues can form quickly.</li>
+          </ul>
+          <div class="btn-row">
+            <a class="btn" href="https://www.ec.or.ug/" target="_blank" rel="noopener">EC Updates</a>
+            <a class="btn" href="https://www.ec.or.ug/elections" target="_blank" rel="noopener">Elections Info</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="section" id="how-to-vote">
+      <div class="container">
+        <h2>How to vote — general steps</h2>
+        <ol class="list">
+          <li>Verify your name on the voters register at the station.</li>
+          <li>Present ID as required and receive ballot(s).</li>
+          <li>Mark your preferred candidate in secrecy and correctly fold ballot(s).</li>
+          <li>Drop in the right ballot box and follow presiding officer guidance.</li>
+        </ol>
+        <p class="note">Always follow official EC instructions at your station.</p>
+      </div>
+    </section>
+
+    <section class="section" id="results">
+      <div class="container card-grid two">
+        <article class="card">
+          <h3>Official results</h3>
+          <p class="muted">Rely on EC announcements and accredited media. Avoid unverified social media tallies.</p>
+          <a class="btn" href="https://www.ec.or.ug/" target="_blank" rel="noopener">Official Results (EC)</a>
+        </article>
+        <article class="card">
+          <h3>Safety & reporting</h3>
+          <p class="muted">For safety or election-related incidents, contact authorities using official channels in your area.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <p>Disclaimer: Non‑partisan civic resource. For authoritative information, consult the Electoral Commission of Uganda.</p>
+      <p>Useful links: <a href="https://www.ec.or.ug/" target="_blank" rel="noopener">EC</a> · <a href="https://www.ec.or.ug/voters" target="_blank" rel="noopener">Voters</a> · <a href="https://www.ec.or.ug/elections" target="_blank" rel="noopener">Elections</a></p>
+    </div>
+  </footer>
+  <script src="main.js"></script>
+</body>
+</html>

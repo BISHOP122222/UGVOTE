@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Voter Guide — Uganda Votes 2026</title>
+  <meta name="description" content="Eligibility, registration, verification, and FAQs for Uganda's 2026 general elections." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="nav" role="banner">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html"><span class="flag" aria-hidden="true"><span class="b"></span><span class="y"></span><span class="r"></span><span class="b"></span><span class="y"></span><span class="r"></span></span><strong>Uganda Votes 2026</strong></a>
+      <nav class="menu" aria-label="Primary">
+        <a aria-current="page" href="voter-guide.html">Voter Guide</a>
+        <a href="candidates.html">Candidates & Issues</a>
+        <a href="polling.html">Polling & Results</a>
+        <a href="resources.html">Resources</a>
+        <a class="cta-btn" href="https://www.ec.or.ug/" target="_blank" rel="noopener">EC Website</a>
+      </nav>
+      <button class="hamburger" aria-label="Open menu" onclick="toggleMenu()">☰</button>
+    </div>
+    <div id="drawer" class="drawer" hidden>
+      <a aria-current="page" href="voter-guide.html">Voter Guide</a>
+      <a href="candidates.html">Candidates & Issues</a>
+      <a href="polling.html">Polling & Results</a>
+      <a href="resources.html">Resources</a>
+      <a class="cta-btn" href="https://www.ec.or.ug/" target="_blank" rel="noopener">EC Website</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container">
+        <span class="badge">Guide</span>
+        <h1>Voter Guide</h1>
+        <p class="muted">Everything you need to know to be ready for 2026: eligibility, registration, verification, and what to expect.</p>
+      </div>
+    </section>
+
+    <section class="section" id="eligibility">
+      <div class="container grid-2">
+        <div>
+          <h2>Eligibility</h2>
+          <ul class="list">
+            <li>Ugandan citizen aged 18+ by election day.</li>
+            <li>Possess National ID (NIN) or registration slip (NIRA).</li>
+            <li>Registered with the Electoral Commission (EC).</li>
+          </ul>
+          <p class="note">If unsure, verify your status on official EC platforms.</p>
+        </div>
+        <div>
+          <img src="https://www.istockphoto.com/photo/vote-gm172800007-5242925?utm_campaign=srp_photos_top&utm_content=https%3A%2F%2Funsplash.com%2Fs%2Fphotos%2Fvoting%3Flicense%3Dfree&utm_medium=affiliate&utm_source=unsplash&utm_term=voting%3A%3Aad-balancing-template%3Acontrol" alt="Citizens lining up for registration" loading="lazy" />
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="registration">
+      <div class="container">
+        <h2>Registration & Updates — Steps</h2>
+        <ol class="list">
+          <li>Have your National ID or NIRA registration slip ready.</li>
+          <li>Visit your local EC registration/update centre when the exercise is open.</li>
+          <li>Provide accurate biodata and select your polling station.</li>
+          <li>Keep any acknowledgement/update slip safely.</li>
+        </ol>
+        <p class="note">Timelines and centres are announced by the EC. Follow official guidance.</p>
+      </div>
+    </section>
+
+    <section class="section" id="verify">
+      <div class="container">
+        <h2>Verify your status</h2>
+        <p class="muted">Check your registration details and polling station through official platforms.</p>
+        <div class="btn-row">
+          <a class="btn" href="https://www.ec.or.ug/" target="_blank" rel="noopener">EC Website</a>
+          <a class="btn" href="https://www.ec.or.ug/voters" target="_blank" rel="noopener">Voter Information</a>
+        </div>
+        <p class="note">Avoid sharing personal data on unverified websites. Confirm URLs.</p>
+      </div>
+    </section>
+
+    <section class="section" id="faqs">
+      <div class="container">
+        <h2>Frequently Asked Questions</h2>
+        <div class="card-grid two">
+          <article class="card"><h3>What if I lost my ID?</h3><p>Contact NIRA for ID replacement or use your registration slip as guided. Always follow EC instructions.</p></article>
+          <article class="card"><h3>Can I change my polling station?</h3><p>During EC update periods, you may request changes at designated centres. Bring required proof.</p></article>
+          <article class="card"><h3>How do students vote?</h3><p>Students should register where they reside or as guided by EC for special circumstances.</p></article>
+          <article class="card"><h3>Accessibility</h3><p>Persons with disabilities and older persons should receive support at polling stations per EC procedures.</p></article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <p>Disclaimer: Non‑partisan civic resource. For authoritative information, consult the Electoral Commission of Uganda.</p>
+      <p>Useful links: <a href="https://www.ec.or.ug/" target="_blank" rel="noopener">EC</a> · <a href="https://www.ec.or.ug/voters" target="_blank" rel="noopener">Voters</a> · <a href="https://www.ec.or.ug/elections" target="_blank" rel="noopener">Elections</a></p>
+    </div>
+  </footer>
+  <script src="main.js"></script>
+</body>
+</html>
